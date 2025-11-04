@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="DFU_Bootloader" location="C:/WorkingDir/ZYNQ_DFU/ZYNQ_USB_DFU_FW/DFU_Bootloader" platform="C:/WorkingDir/ZYNQ_DFU/ZYNQ_USB_DFU_FW/AX7Z010B_board_wrapper/export/AX7Z010B_board_wrapper/AX7Z010B_board_wrapper.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="DFU_Bootloader_system" sysConfig="AX7Z010B_board_wrapper" runtime="cpp" cpu="standalone_ps7_cortexa9_0" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="e3d3e0cdfdaea30a39236712c00ce7cc">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1966683264">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.2069167930" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

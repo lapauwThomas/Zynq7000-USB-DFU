@@ -1,0 +1,18 @@
+vitis_workspace/
+.Xil/
+Serial_debug_config.txt
+.metadata/
+*.log
+.analytics
+**/RemoteSystemsTempFiles/
+
+
+venv/
+
+
+# Eclipse project files
+.project
+.cproject
+.settings/
+.metadata/
+AX7Z010B_board_wrapper/
